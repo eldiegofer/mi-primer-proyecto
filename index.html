@@ -1,35 +1,175 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="StoryCreator Cuentrix - Genera historias cautivadoras para plataformas de audio">
-    <meta name="keywords" content="generador de historias, cuentos, narrativa, storytelling, audio stories">
-    <meta property="og:title" content="StoryCreator Cuentrix">
-    <meta property="og:description" content="Genera historias cautivadoras para plataformas de audio">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="StoryCreator Cuentrix">
-    <meta name="twitter:description" content="Genera historias cautivadoras para plataformas de audio">
-    <title>StoryCreator Cuentrix</title>
-    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
-    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
-    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link href="styles/main.css" rel="stylesheet">
-    <link href="styles/form.css" rel="stylesheet">
-    <link href="styles/story.css" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DinHive - Donde tu dinero trabaja inteligentemente 🐝</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #f7faf7;
+      color: #1f2f28;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: #e6f4ea;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      color: #173a2d;
+      margin-bottom: 15px;
+    }
+    header p {
+      font-size: 1.2rem;
+      color: #445c50;
+      max-width: 600px;
+      margin: 0 auto 30px;
+    }
+    .btn {
+      background-color: #1f5c45;
+      color: #fff;
+      padding: 12px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background-color: #27a36d;
+    }
+    section {
+      padding: 80px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      color: #173a2d;
+      font-size: 2rem;
+      margin-bottom: 40px;
+    }
+    .grid {
+      display: grid;
+      gap: 40px;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 25px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+    }
+    .card h3 {
+      color: #1f5c45;
+      margin-bottom: 12px;
+    }
+    .card p {
+      font-size: 0.95rem;
+      color: #4b6258;
+    }
+    footer {
+      background-color: #173a2d;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    footer a {
+      color: #a8f5c0;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
 </head>
 <body>
-    <div id="root"></div>
-    <script type="text/babel" src="components/Header.js"></script>
-    <script type="text/babel" src="utils/protagonistGenerator.js"></script>
-    <script type="text/babel" src="components/StoryForm.js"></script>
-    <script type="text/babel" src="components/StoryDisplay.js"></script>
-    <script type="text/babel" src="components/LoadingSpinner.js"></script>
-    <script type="text/babel" src="components/StoryboardCreator.js"></script>
-    <script type="text/babel" src="utils/storyAgent.js"></script>
-    <script type="text/babel" src="app.js"></script>
+
+  <!-- Hero Section -->
+  <header>
+    <h1>Organiza tus finanzas como una colmena 🐝</h1>
+    <p>DinHive te ayuda a construir tu bienestar financiero celda por celda: ingresos, gastos, ahorros e inversiones, todo en un solo lugar.</p>
+    <a href="#por-que" class="btn">Descubre DinHive</a>
+    <a href="#demo" class="btn" style="background-color:#27a36d; margin-left:10px;">Ver Demo</a>
+  </header>
+
+  <!-- Qué es DinHive -->
+  <section id="que-es">
+    <h2>¿Qué es DinHive?</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+      DinHive es una plataforma de gestión financiera impulsada por inteligencia artificial que te ayuda a organizar, analizar y optimizar tu dinero. 
+      Inspirada en la estructura perfecta de una colmena, cada módulo está diseñado para construir tu patrimonio paso a paso.
+    </p>
+  </section>
+
+  <!-- Por qué DinHive -->
+  <section id="por-que">
+    <h2>¿Por qué DinHive?</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>📊 Organización Perfecta</h3>
+        <p>Como una colmena, cada aspecto de tus finanzas tiene su lugar. Visualiza ingresos, gastos, ahorros e inversiones en un solo sitio.</p>
+      </div>
+      <div class="card">
+        <h3>💡 Inteligencia Financiera</h3>
+        <p>Asesor financiero con IA que analiza tu situación y te ofrece recomendaciones personalizadas para mejorar tu salud financiera.</p>
+      </div>
+      <div class="card">
+        <h3>🎯 Metas de Ahorro</h3>
+        <p>Define objetivos claros y rastrea tu progreso. Cada depósito te acerca a tus sueños, como las abejas construyen su colmena.</p>
+      </div>
+      <div class="card">
+        <h3>📈 Control Total</h3>
+        <p>Gestiona gastos fijos, variables, de mercado y anuales. Marca transacciones como completadas y mantén todo bajo control.</p>
+      </div>
+      <div class="card">
+        <h3>🏦 Patrimonio Neto</h3>
+        <p>Visualiza tus activos y pasivos en tiempo real. Entiende tu situación financiera completa de un vistazo.</p>
+      </div>
+      <div class="card">
+        <h3>🔒 Seguro y Privado</h3>
+        <p>Tus datos están protegidos con los más altos estándares de seguridad. Tu información financiera es solo tuya.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filosofía -->
+  <section>
+    <h2>Nuestra Filosofía</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+      Así como las abejas construyen su colmena celda por celda, DinHive te guía para construir un sistema financiero estable y autosuficiente.  
+      Nuestro logo, un hexágono isométrico, simboliza eficiencia, orden y crecimiento colectivo.
+    </p>
+  </section>
+
+  <!-- CTA Final -->
+  <section id="demo" style="text-align:center;">
+    <h2>Únete a la colmena financiera del futuro 🐝</h2>
+    <p>Empieza hoy a construir tu libertad financiera con DinHive.</p>
+    <a href="#" class="btn">Probar Gratis</a>
+    <a href="#ayuda" class="btn" style="background-color:#27a36d; margin-left:10px;">Obtener Ayuda</a>
+  </section>
+
+  <!-- Footer -->
+  <footer id="ayuda">
+    <p>© 2025 DinHive. Todos los derechos reservados.</p>
+    <p>
+      <a href="#que-es">Qué es DinHive</a> |
+      <a href="#por-que">Por qué DinHive</a> |
+      <a href="#demo">Demo</a> |
+      <a href="#">Centro de Ayuda</a>
+    </p>
+    <p style="margin-top:10px;">DinHive: donde tu dinero trabaja tan inteligentemente como una colmena. 🔶</p>
+  </footer>
+
 </body>
 </html>
